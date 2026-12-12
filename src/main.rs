@@ -39,3 +39,7 @@
 // }
 
 
+
+fn main() {
+    println!("Rust exercise notes: uncomment one example in src/main.rs to try it.");
+}
