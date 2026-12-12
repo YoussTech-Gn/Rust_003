@@ -4,10 +4,10 @@ A collection of early Rust exercises and notes. The current source contains comm
 
 ## Explore
 
-Requires a Rust toolchain that supports the 2024 edition. Read `src/main.rs` for the examples. Uncomment and adapt one complete example at a time before running:
+Requires a Rust toolchain that supports the 2024 edition. Read `src/main.rs` for the examples. Run the current entry point:
 
 ```sh
 cargo run
 ```
 
-The checked-in file may not contain an active `main` function; it is intended as notes to work through.
+The entry point prints a note. To try an example, replace it with one complete example at a time.
